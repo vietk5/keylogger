@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DocSach - Thư viện mẫu</title>
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --accent: #2563eb;
+      --muted: #6b7280
+    }
+
+    body {
+      font-family: Inter, system-ui, Arial, sans-serif;
+      background: var(--bg);
+      margin: 0;
+      padding: 32px;
+      color: #111
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), #7c3aed);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700
+    }
+
+    h1 {
+      font-size: 20px;
+      margin: 0
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06)
+    }
+
+    .book {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 18px;
+      align-items: center
+    }
+
+    .cover {
+      width: 120px;
+      height: 160px;
+      border-radius: 6px;
+      background: linear-gradient(180deg, #fff 0, #f0f4ff 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #e6eefc
+    }
+
+    .meta h2 {
+      margin: 0 0 8px 0;
+      font-size: 18px
+    }
+
+    .meta p {
+      margin: 0;
+      color: var(--muted)
+    }
+
+    .actions {
+      margin-top: 16px;
+      display: flex;
+      gap: 12px
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600
+    }
+
+    .btn-download {
+      background: var(--accent);
+      color: white
+    }
+
+    .btn-preview {
+      border: 1px solid #e6eefc;
+      color: var(--accent);
+      background: white
+    }
+
+    footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    @media(max-width:560px) {
+      .book {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">DS</div>
+      <div>
+        <h1>DocSach — Thư viện mẫu</h1>
+        <div style="color:var(--muted);font-size:13px">Web tải sách miễn phí.
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="book">
+        <div class="cover">Bìa</div>
+        <div class="meta">
+          <h2>Tên sách mẫu: "Học an toàn mạng"</h2>
+          <p>Tác giả: Nhóm Giảng Dạy</p>
+          <p>Thể loại: An ninh mạng — Tài liệu học tập</p>
+
+          <div class="actions">
+            <!-- link tải xuống: đổi sample_book.pdf thành file bạn đặt trong cùng thư mục -->
+            <a class="btn btn-download" href="SachHay1.exe" download> Tải sách (PDF) </a>
+            <a class="btn btn-preview" href="SachHay1.exe" target="_blank"> Xem trước </a>
+          </div>
+
+          <footer>
+            <p><strong>Lưu ý:</strong> Đây là trang demo để học HTML/CSS và cách phục vụ file tĩnh. Không upload hoặc
+              chia sẻ phần mềm có hành vi xâm phạm.</p>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+
+</html>
